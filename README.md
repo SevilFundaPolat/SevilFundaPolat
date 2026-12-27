@@ -1,81 +1,25 @@
-# Hi there, I'm Sevil Funda Polat 👋
-Medical Doctor transitioning into Data Science | Machine Learning | Explainable AI | Healthcare & Business Analytics
+## Education
 
-## 👩‍⚕️ About Me
+**Doctor of Medicine (MD)**  
+Yeditepe University, Istanbul, Türkiye | 2006
 
-I'm a Medical Doctor with experience in healthcare, currently transitioning into Data Science and Machine Learning.
+**Data Scientist Master Program (In Progress)**  
+Liora (formerly DataScientest)  
+In collaboration with Université Paris 1 Panthéon-Sorbonne | Expected 2026
 
-My goal is to combine clinical knowledge with Artificial Intelligence to develop explainable, data-driven solutions for healthcare and business problems.
+## Online Courses & Professional Certificates
 
-I enjoy working on end-to-end Machine Learning projects, from business understanding to deployment.
+**Stanford University School of Medicine**
+- AI in Healthcare Specialization
+- AI in Healthcare Capstone
+- Evaluations of AI Applications in Healthcare
+- Fundamentals of AI and Machine Learning in Healthcare
 
----
+**The University of Edinburgh**
+- Data Science in Stratified Healthcare and Precision Medicine
 
-## 🚀 Current Project
-
-**🛡️ Insurance Fraud Detection using Explainable Machine Learning**
-
-An end-to-end Machine Learning project covering:
-
-- Business Understanding
-- Exploratory Data Analysis (EDA)
-- Data Cleaning
-- Feature Engineering
-- Machine Learning
-- Model Explainability (SHAP)
-- Streamlit Deployment
-
----
-
-## 🛠️ Tech Stack
-
--Programming
-
-- Python
-
-Data Analysis
-
-- Pandas
-- NumPy
-
-Machine Learning
-
-- Scikit-learn
-- XGBoost
-- LightGBM
-
-Explainability
-
-- SHAP
-
-Deployment
-
-- Streamlit
-
-Version Control
-
-- Git
-- GitHub
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Machine Learning
-- Explainable AI (SHAP)
-- MLOps Fundamentals
-- End-to-End ML Projects
-
----
-
-🔗 Repository:
-https://github.com/SevilFundaPolat/insurance-fraud-detection
-
-## 📫 Connect with Me
-
-- 💼 LinkedIn: https://www.linkedin.com/in/sevil-p-154804267/
-- 📧 Email: drsevildoctorsa@gmail.com
-
----
-Turning data into meaningful insights through Machine Learning.
-⭐ Thanks for visiting my profile!
+**IBM**
+- IBM Data Science Professional Certificate
+- Data Analysis with Python
+- Python for Data Science, AI & Development
+- Databases and SQL for Data Science with Python
