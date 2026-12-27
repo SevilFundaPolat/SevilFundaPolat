@@ -1,3 +1,15 @@
+# Sevil Funda Polat
+
+**Medical Doctor | Data Science | Machine Learning | Healthcare AI**
+
+## About
+
+I'm a Medical Doctor with over 20 years of experience in clinical practice, public health, occupational health, and the pharmaceutical industry.
+
+I'm currently building my expertise in Data Science and Machine Learning, with a focus on healthcare applications. Through hands-on projects and continuous learning, I'm developing skills in data analysis, data engineering, and predictive modelling.
+
+I bring a clinical perspective to data science, combining medical knowledge with technical skills to explore real-world problems and develop meaningful, data-driven solutions.
+
 ## Education
 
 **Doctor of Medicine (MD)**  
